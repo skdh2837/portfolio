@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sabbir Fakir | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <h1 class="fade-in">Sabbir Fakir</h1>
+  <p class="slide-in">Creative Graphic Designer & Digital Service Provider</p>
+  <a href="#portfolio" class="btn">View Portfolio</a>
+</header>
+
+<!-- ABOUT -->
+<section class="section">
+  <h2>About Me</h2>
+  <p>
+    I am a creative graphic designer specializing in branding, print design,
+    and digital services. I help brands look professional and grow online.
+  </p>
+</section>
+
+<!-- SERVICES -->
+<section class="section gray">
+  <h2>My Services</h2>
+
+  <div class="services">
+    <div class="card">Logo Design</div>
+    <div class="card">Flyer Design</div>
+    <div class="card">Brochure Design</div>
+    <div class="card">Banner Design</div>
+    <div class="card">Poster Design</div>
+    <div class="card">Business Card Design</div>
+    <div class="card">Packaging Design</div>
+    <div class="card">Brand Identity</div>
+    <div class="card">Email Signature Creation</div>
+    <div class="card">Backlink Service</div>
+    <div class="card">Facebook Page Management</div>
+    <div class="card">SEO Service</div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="section" id="portfolio">
+  <h2>My Work</h2>
+
+  <div class="portfolio">
+    <div class="work">Your Design 1</div>
+    <div class="work">Your Design 2</div>
+    <div class="work">Your Design 3</div>
+    <div class="work">Your Design 4</div>
+  </div>
+
+  <p class="note">👉 Later you can replace these with images</p>
+</section>
+
+<!-- CONTACT -->
+<section class="section gray">
+  <h2>Contact Me</h2>
+
+  <div class="contact">
+    <p><strong>Name:</strong> Sabbir Fakir</p>
+    <p><strong>Email:</strong> blacksabbir22@gmail.com</p>
+    <p><strong>Phone:</strong> 01625058751</p>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Sabbir Fakir | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
